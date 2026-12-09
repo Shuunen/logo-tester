@@ -6,7 +6,7 @@ function hasChildren(node: object): node is { props: { children: ReactNode } } {
 
 /**
  * Extract the plain text of a React node, used to derive stable test ids
- * @param node the React node to read
+ * @param node - the React node to read
  * @returns the concatenated text, empty string when there is none
  */
 export function getNodeText(node: ReactNode): string {

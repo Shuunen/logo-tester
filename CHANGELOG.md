@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Updated the dependencies, pnpm to 12.28.0 and Node to 26.15.0
+- Turned off the oxlint `vitest/padding-around-all` and `vitest/padding-around-expect-groups` rules and put a hyphen before the `@param` descriptions
 - Added a VS Code colour scheme to tell this project window apart
 - Dropped the redundant `run_install` option from the CI
 - Tested the upload, the rating buttons and the button component

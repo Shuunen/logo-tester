@@ -13,7 +13,7 @@ export function getCriteriaIndexes(content: string): number[] {
 
 /**
  * Criteria scores are stored positionally, so their indexes must start at 0 and never repeat or skip a slot
- * @param content the source file content
+ * @param content - the source file content
  * @returns true when indexes form a contiguous 0..n sequence, or when the file has no criteria at all
  */
 export function hasContiguousCriteriaIndexes(content: string): boolean {
